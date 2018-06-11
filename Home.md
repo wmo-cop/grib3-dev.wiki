@@ -5,3 +5,4 @@
 
 ## Implementations
 - [python-bufr](https://github.com/pytroll/python-bufr)
+- [pybufrkit](https://github.com/ywangd/pybufrkit) (Pure Python implementation)
